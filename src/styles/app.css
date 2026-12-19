@@ -1,0 +1,73 @@
+/* Brex design system (Refero): white concrete, single ember.
+   Paper #ffffff, Fog #f3f3f7, Ember #ff5900, Abyss #000710,
+   Graphite #60646c, Pewter #6f737b, Mist borders, 12px radius, no shadows. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #ffffff;
+  color: #15191e;
+  letter-spacing: -0.01em;
+  font-feature-settings: "calt" 0, "liga" 0;
+}
+.wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+.topbar { background: #000710; color: #ffffff; }
+.topbar-inner { display: flex; justify-content: space-between; align-items: center; padding-top: 18px; padding-bottom: 18px; }
+.logo { font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
+.ember { color: #ff5900; }
+.topbar-note { color: #9aa3ad; font-size: 14px; }
+.hero { padding: 64px 0 8px; }
+.hero h1 { font-size: 48px; font-weight: 500; letter-spacing: -0.025em; margin: 0 0 16px; }
+.hero p { color: #60646c; font-size: 16px; line-height: 1.5; max-width: 640px; margin: 0; }
+.panel { padding: 48px 0; }
+.panel.fog { background: #f3f3f7; border-radius: 12px; padding: 32px; margin: 8px 0; }
+.panel h2 { font-size: 24px; font-weight: 500; letter-spacing: -0.01em; margin: 0 0 24px; }
+.uploader {
+  border: 1px dashed #c9ccd4; border-radius: 12px; padding: 48px 24px;
+  text-align: center; cursor: pointer; background: #ffffff;
+}
+.uploader.dragging { border-color: #ff5900; background: #fff7f2; }
+.uploader-title { font-size: 18px; font-weight: 500; margin: 0 0 6px; }
+.uploader-sub { color: #6f737b; font-size: 14px; margin: 0; }
+.operations { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+.op-category h3 { font-size: 14px; font-weight: 600; margin: 0 0 12px; }
+.op-list { display: flex; flex-direction: column; gap: 8px; }
+.op-btn {
+  text-align: left; background: #ffffff; border: 1px solid #e2e4ea; border-radius: 12px;
+  padding: 10px 14px; font: inherit; font-size: 14px; cursor: pointer; color: #15191e;
+}
+.op-btn:hover { border-color: #15191e; }
+.op-btn.active { border-color: #ff5900; color: #ff5900; font-weight: 500; }
+.params { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 24px; }
+.param { display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #60646c; min-width: 220px; }
+.param input[type="range"] { accent-color: #ff5900; }
+.param select {
+  font: inherit; padding: 8px 12px; border: 1px solid #e2e4ea; border-radius: 12px; background: #ffffff;
+}
+.actions { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+.primary {
+  background: #ff5900; color: #ffffff; border: none; border-radius: 12px;
+  padding: 14px 36px; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer;
+}
+.primary:disabled { background: #c9ccd4; cursor: not-allowed; }
+.secondary {
+  background: #ffffff; color: #15191e; border: 1px solid #15191e; border-radius: 12px;
+  padding: 14px 24px; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer;
+}
+.error { color: #c81e1e; font-size: 14px; margin-top: 16px; }
+.meta { color: #6f737b; font-size: 14px; margin-top: 16px; }
+.comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 720px) { .comparison { grid-template-columns: 1fr; } .hero h1 { font-size: 36px; } }
+.card { margin: 0; border: 1px solid #e2e4ea; border-radius: 12px; padding: 16px; background: #ffffff; }
+.card figcaption { font-size: 14px; font-weight: 500; margin-bottom: 12px; }
+.card img { width: 100%; border-radius: 6px; display: block; }
+.placeholder {
+  color: #6f737b; font-size: 14px; text-align: center; padding: 64px 16px;
+  background: #f3f3f7; border-radius: 6px;
+}
+.history { display: flex; gap: 16px; flex-wrap: wrap; }
+.history-item { margin: 0; width: 160px; }
+.history-item img { width: 100%; border-radius: 12px; border: 1px solid #e2e4ea; display: block; }
+.history-item figcaption { font-size: 13px; margin-top: 8px; }
+.history-item figcaption span { color: #6f737b; }
+.footer { background: #000710; color: #9aa3ad; font-size: 14px; padding: 32px 0; margin-top: 48px; }
